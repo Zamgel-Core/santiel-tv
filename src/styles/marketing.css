@@ -87,3 +87,18 @@
 .future-cta{white-space:nowrap;font-size:12px!important;padding:12px 14px!important}
 @media(max-width:900px){.future-plans{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.future-cta{grid-column:1/-1;justify-content:center}}
 @media(max-width:520px){.future-plans{grid-template-columns:1fr;padding:17px;gap:14px}.future-cta{width:100%}.future-plans-intro h3{font-size:18px}}
+
+/* Brand names identify app catalog categories; use neutral labels, not provider logos. */
+.platform-catalog{position:relative;overflow:hidden;margin-top:22px;padding:25px 28px;border:1px solid #d6b16636;border-radius:18px;background:radial-gradient(ellipse at 90% 0,#6c502225,transparent 62%),linear-gradient(145deg,#1a1920,#101217)}
+.platform-catalog-header{display:flex;align-items:center;gap:15px;margin-bottom:21px}
+.platform-kicker{font-size:10px;letter-spacing:.14em;font-weight:850;color:#e6c578}
+.platform-catalog-header h3{font-size:24px;letter-spacing:-.035em;line-height:1.2;margin:4px 0 6px}
+.platform-catalog-header p{font-size:13px;line-height:1.5;color:#b5b6be}
+.platform-catalog-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.platform-label{display:flex;align-items:center;gap:10px;min-width:0;min-height:57px;padding:11px 14px;border:1px solid #f4d88b1c;border-radius:9px;background:linear-gradient(110deg,#29241c,#191a20 65%);color:#f3efdf;font-size:16px;font-weight:850;letter-spacing:-.02em}
+.platform-index{color:#a48f61;font-size:10px;font-weight:800;letter-spacing:.08em;flex-shrink:0}
+.platform-label>span:nth-child(2){flex:1;overflow-wrap:anywhere}
+.platform-label>svg{color:#c2a768;flex-shrink:0}
+.platform-note{font-size:11px;color:#aeb0b9;margin-top:15px;line-height:1.5}
+@media(max-width:750px){.platform-catalog{padding:18px}.platform-catalog-header{gap:11px}.platform-catalog-header h3{font-size:21px}.platform-catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.platform-label{min-height:47px;padding:9px;gap:6px;font-size:13px}.platform-label>svg{width:13px;height:13px}.platform-index{font-size:9px}}
+@media(max-width:380px){.platform-label{font-size:12px}.platform-index{display:none}}
